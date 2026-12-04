@@ -754,7 +754,7 @@ function renderResult(view, mySeat) {
       title = win ? '你赢了！' : '你输了';
       cls = win ? 'wr' : 'wb';
     } else {
-      title = `${playerName(view, winner)} 获胜`;
+      title = `${escapeHtml(playerName(view, winner))} 获胜`;
       cls = 'c' + winner;
     }
   } else {
